@@ -1,2 +1,2 @@
-print("Welcome")
-print("technology")
+
+print("Welcome to kolhapur")
